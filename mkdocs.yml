@@ -57,7 +57,14 @@ nav:
               - Ensamblaje y Conexión: robots/mini-sumo/rc-profesional/ensamblaje.md
               - Descarga STL: robots/mini-sumo/rc-profesional/descargas.md
   
-  - Proyectos: Robótica/index.md 
+  - Proyectos:
+      - Laboratorio de Proyectos: Robótica/index.md
+      - Esquivador de Obstáculos:
+          - Introducción: Robótica/esquivador/index.md
+          - Materiales: Robótica/esquivador/materiales.md
+          - Ensamblaje y Conexiones: Robótica/esquivador/ensamblaje.md
+          - Código Arduino: Robótica/esquivador/codigo.md
+          - Descarga STL: Robótica/esquivador/descarga.md
   - Comunidad:
       - comunidad/galeria.md
   - Redes y Contacto: contacto.md
