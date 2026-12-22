@@ -51,3 +51,12 @@ Para el frente de choque:
 | **Densidad de relleno** | 30% a 40% |
 | **Patrón de relleno** | Giroide o Rejilla |
 | **Soportes** | No requeridos en zonas críticas |
+
+<div style="border-left: 4px solid #0097a7; background: rgba(0, 184, 212, 0.06); padding: 1.2rem 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0;">
+  <p style="font-size: 1.05rem; font-style: italic; margin: 0 0 0.6rem 0;">
+    "Si lo puedes imaginar, lo puedes crear."
+  </p>
+  <p style="font-size: 0.92rem; opacity: 0.9; margin: 0;">
+    ¿Ya armaste tu versión? <strong>Envíame una foto o video a <a href="https://www.instagram.com/_ak10n_/" target="_blank" style="color: #00b8d4; text-decoration: none;">@_ak10n_</a></strong> para compartirlo en la comunidad y mostrar tu robot funcionando.
+  </p>
+</div>
