@@ -26,8 +26,9 @@ Esta guía detalla paso a paso el montaje mecánico del **Robot Esquivador de Ob
 El circuito integra el **Arduino Nano**, el puente H **TB6612FNG**, el sensor **HC-SR04** y los dos motores TT directamente sobre la **protoboard de 400 puntos**:
 
 <div align="center" style="margin: 1.5rem 0;">
-  <img src="../../assets/images/Electronica_esq.PNG" alt="Esquema de conexiones en protoboard del Esquivador de Obstáculos" style="max-height: 460px; width: auto; border-radius: 12px; border: 1px solid rgba(0, 184, 212, 0.35); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); display: inline-block;">
+  <img src="../../assets/images/Electronica_esq.PNG" alt="Robot Esquivador de Obstáculos" style="max-height: 420px; width: auto; border-radius: 12px; border: 1px solid rgba(0, 184, 212, 0.35); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); display: inline-block;">
 </div>
+
 
 !!! warning "Nota sobre la Alimentación (LiPo 2S vs. Pila de 9V)"
     En el diagrama ilustrativo aparece una **pila cuadrada de 9V** únicamente como referencia visual del punto donde se conecta la energía positiva y negativa en el riel inferior de la protoboard. **En el armado real debes utilizar una batería LiPo 2S (7.4 V)**, ya que las pilas de 9V comunes no entregan la corriente suficiente para mover ambos motores y provocan que el Arduino se reinicie constantemente.
@@ -42,9 +43,10 @@ El circuito integra el **Arduino Nano**, el puente H **TB6612FNG**, el sensor **
   - `GND` → **GND** común.
   - `Trig` / `Echo` → Pines digitales **D10 / D11** del Arduino mediante cables jumper Hembra–Macho.
 
-  <div align="center" style="margin: 1.5rem 0;">
+<div align="center" style="margin: 1.5rem 0;">
   <img src="../../assets/images/Conexiones.jpeg" alt="Robot Esquivador de Obstáculos" style="max-height: 420px; width: auto; border-radius: 12px; border: 1px solid rgba(0, 184, 212, 0.35); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); display: inline-block;">
 </div>
+
 
 
 ---

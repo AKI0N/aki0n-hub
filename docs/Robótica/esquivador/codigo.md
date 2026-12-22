@@ -44,7 +44,6 @@ Puedes calibrar el comportamiento del robot modificando únicamente estas consta
 | **`TIEMPO_GIRO`** | `600` | Tiempo en milisegundos que gira a la derecha para buscar una ruta libre. |
 
 ---
-
 ## 📄 Sketch Completo
 
 Copia el siguiente código en **Arduino IDE**, selecciona la placa **Arduino Nano** (procesador *ATmega328P* o *Old Bootloader*) y súbelo por USB:
@@ -209,3 +208,9 @@ void detener() {
   digitalWrite(BI1, LOW);
   digitalWrite(BI2, LOW);
 }
+```
+<div style="margin-top: 2rem;">
+  <a href="../descarga/" style="display: inline-block; background: #0097a7; color: #fff; font-weight: bold; padding: 0.6rem 1.2rem; border-radius: 6px; text-decoration: none;">
+    → Siguiente: Descarga STL
+  </a>
+</div>

@@ -6,8 +6,6 @@ Esta lista reúne todos los componentes electrónicos, mecánicos y de conexión
 
 ## ⚡ Electrónica y Control
 
-## ⚡ Electrónica y Control
-
 | Imagen | Componente | Cantidad | Descripción / Función |
 | :---: | :--- | :---: | :--- |
 | <img src="../../assets/images/arduinonano.jpeg" width="65" style="border-radius: 6px;"> | **Arduino Nano** | 1 | Microcontrolador principal encargado de leer el sensor y controlar la lógica de evasión. |
