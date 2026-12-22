@@ -4,7 +4,7 @@
 Bienvenido a la guía de construcción del **Esquivador de Obstáculos**, un robot móvil autónomo diseñado como plataforma práctica para dominar la integración entre **sensores, electrónica de potencia y programación en Arduino**.
 
 <div align="center" style="margin: 1.5rem 0;">
-  <img src="../../../../assets/images/Robot_esq.jpeg" alt="Esquema de conexiones electrónicas" style="max-height: 480px; width: auto; border-radius: 12px; border: 1px solid rgba(0, 229, 255, 0.25); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6); display: inline-block;">
+  <img src="../../assets/images/Robot_esq.jpeg" alt="Robot Esquivador de Obstáculos" style="max-height: 420px; width: auto; border-radius: 12px; border: 1px solid rgba(0, 184, 212, 0.35); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); display: inline-block;">
 </div>
 
 ---
