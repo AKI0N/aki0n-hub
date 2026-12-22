@@ -19,7 +19,7 @@ El objetivo principal es construir desde cero un vehículo diferencial capaz de 
 La lógica del robot se basa en un ciclo continuo de tres etapas:
 
 1. **Percepción (Sensor Ultrasónico HC-SR04):** Emite un pulso acústico frontal y mide el tiempo que tarda en rebotar para calcular la distancia exacta al obstáculo más cercano.
-2. **Procesamiento (Arduino):** Evalúa si la distancia medida está por debajo del umbral de seguridad configurado (por ejemplo, **15 cm – 20 cm**).
+2. **Procesamiento (Arduino):** Evalúa si la distancia medida está por debajo del umbral de seguridad configurado.
 3. **Acción (Driver TB6612FNG + Motores):** Si el camino está despejado, avanza; si detecta un obstáculo, detiene las ruedas, retrocede brevemente y gira para buscar una ruta libre.
 
 ---

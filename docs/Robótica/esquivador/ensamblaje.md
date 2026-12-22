@@ -7,18 +7,24 @@ Esta guía detalla paso a paso el montaje mecánico del **Robot Esquivador de Ob
 ## 🔩 Paso 1: Montaje Mecánico del Chasis
 
 1. **Motores Amarillos TT:**
-   - Ubica ambos motorreductores amarillos (1 eje) dentro de los soportes laterales traseros del chasis 3D, cuidando que los ejes salgan alineados hacia los costados y los terminales eléctricos queden orientados hacia el interior (hacia arriba/adelante).
-   - Pasa los **2 tornillos M3 × 5 cm (50 mm)** a través de los orificios del chasis y de los motores, y ajústalos con sus tuercas por el lado opuesto sin apretar en exceso para evitar fisurar el plástico impreso.
-2. **Rines y Gomas:**
-   - Inserta los rines a presión sobre el eje tipo D de cada motorreductor amarillo.
-   - Coloca las gomas sobre los rines asegurándote de que asienten de manera uniforme en toda la circunferencia para evitar vibraciones al avanzar.
-3. **Sensor Ultrasónico HC-SR04:**
-   - Introduce los dos transductores cilíndricos del sensor **HC-SR04** desde el interior hacia los dos orificios frontales del chasis 3D.
-   - Verifica que los pines del sensor queden orientados hacia el interior del habitáculo (como se muestra en el diseño) para facilitar la conexión con cables jumper Hembra–Macho.
-4. **Soportes Inferiores (Patines de Apoyo):**
-   - En la parte inferior delantera del chasis se encuentran los alojamientos para los dos **soportes / topes de apoyo**.
-   - Aplica una gota pequeña de pegamento instantáneo (tipo *brujita* / cianoacrilato) y presiona cada soporte en su esquina durante unos segundos hasta que quede firme. Estos apoyos permiten que el robot se deslice suavemente por el suelo sin raspar la base.
 
+    - Ubica ambos motorreductores amarillos (1 eje) dentro de los soportes laterales traseros del chasis 3D, cuidando que los ejes salgan alineados hacia los costados y los terminales eléctricos queden orientados hacia el interior (hacia arriba/adelante).
+    - Pasa los **2 tornillos M3 × 5 cm (50 mm)** a través de los orificios del chasis y de los motores, y ajústalos con sus tuercas por el lado opuesto sin apretar en exceso para evitar fisurar el plástico impreso.
+
+2. **Rines y Gomas:**
+
+    - Inserta los rines a presión sobre el eje tipo D de cada motorreductor amarillo.
+    - Coloca las gomas sobre los rines asegurándote de que asienten de manera uniforme en toda la circunferencia para evitar vibraciones al avanzar.
+
+3. **Sensor Ultrasónico HC-SR04:**
+
+    - Introduce los dos transductores cilíndricos del sensor **HC-SR04** desde el interior hacia los dos orificios frontales del chasis 3D.
+    - Verifica que los pines del sensor queden orientados hacia el interior del habitáculo (como se muestra en el diseño) para facilitar la conexión con cables jumper Hembra–Macho.
+
+4. **Soportes Inferiores (Patines de Apoyo):**
+
+    - En la parte inferior delantera del chasis se encuentran los alojamientos para los dos **soportes / topes de apoyo**.
+    - Aplica una gota pequeña de pegamento instantáneo (tipo *brujita* / cianoacrilato) y presiona cada soporte en su esquina durante unos segundos hasta que quede firme. Estos apoyos permiten que el robot se deslice suavemente por el suelo sin raspar la base.
 ---
 
 ## ⚡ Paso 2: Conexiones Electrónicas en Protoboard

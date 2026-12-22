@@ -7,12 +7,17 @@ Este sketch controla la lógica autónoma del **Robot Esquivador de Obstáculos*
 ## ⚙️ ¿Cómo Funciona la Lógica?
 
 1. **Lectura de distancia (`medirDistanciaCm()`):** Envía un pulso de 10 µs por `TRIG_PIN` y mide el rebote en `ECHO_PIN` con un límite de espera (*timeout*) de 25 ms (~4 m máx.). Si no recibe eco, devuelve `999` para indicar que el camino está despejado.
+
 2. **Secuencia de evasión:** Cuando detecta un obstáculo a una distancia igual o menor a `DISTANCIA_UMBRAL`:
-   - Se detiene brevemente (`500 ms`) para evitar latigazos en los motores.
-   - Retrocede durante `TIEMPO_RETROCESO`.
-   - Hace una pausa corta (`300 ms`), **gira a la derecha** durante `TIEMPO_GIRO` y se detiene (`200 ms`) antes de retomar la marcha.
-   - *Nota:* En esta versión el robot está configurado para girar a la **derecha**, pero puedes cambiar el sentido de giro a la **izquierda** modificando los pines en la función `girarDerecha()`.
-   !!! tip "¿Quieres que gire a la izquierda?"
+
+    - Se detiene brevemente (`500 ms`) para evitar latigazos en los motores.
+    - Retrocede durante `TIEMPO_RETROCESO`.
+    - Hace una pausa corta (`300 ms`), **gira a la derecha** durante `TIEMPO_GIRO` y se detiene (`200 ms`) antes de retomar la marcha.
+    - *Nota:* En esta versión el robot está configurado para girar a la **derecha**, pero puedes cambiar el sentido de giro a la **izquierda** modificando los pines en la función `girarDerecha()`.
+
+3. **Motor B invertido:** En `avanzar()` y `retroceder()`, la polaridad del Motor B está invertida por software para compensar el montaje enfrentado de ambos motores TT en el chasis 3D.
+
+!!! tip "¿Quieres que gire a la izquierda?"
     En este código el robot gira por defecto hacia la **derecha**, pero si prefieres que evada hacia la **izquierda**, simplemente invierte los estados `HIGH` y `LOW` dentro de la función `girarDerecha(int vel)`:
 
     ```cpp
@@ -26,9 +31,8 @@ Este sketch controla la lógica autónoma del **Robot Esquivador de Obstáculos*
       digitalWrite(BI2, HIGH);
       analogWrite(PWMB, vel);
     }
-    ```
+    ``` 
     Luego, en el `loop()`, solo cambia la llamada `girarDerecha(VELOCIDAD);` por `girarIzquierda(VELOCIDAD);`.
-3. **Motor B invertido:** En `avanzar()` y `retroceder()`, la polaridad del Motor B está invertida por software para compensar el montaje enfrentado de ambos motores TT en el chasis 3D.
 
 ---
 
