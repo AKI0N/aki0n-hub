@@ -1,4 +1,3 @@
-
 # 🤖 Robot Esquivador de Obstáculos
 
 Bienvenido a la guía de construcción del **Esquivador de Obstáculos**, un robot móvil autónomo diseñado como plataforma práctica para dominar la integración entre **sensores, electrónica de potencia y programación en Arduino**.

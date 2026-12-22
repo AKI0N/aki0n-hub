@@ -234,3 +234,8 @@ nav.md-path {
 .md-content__button {
   display: none !important;
 }
+.md-typeset pre > code {
+  max-height: 380px;
+  overflow-y: auto;
+  display: block;
+}
