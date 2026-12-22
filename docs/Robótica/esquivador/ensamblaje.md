@@ -25,9 +25,7 @@ Esta guía detalla paso a paso el montaje mecánico del **Robot Esquivador de Ob
 
 El circuito integra el **Arduino Nano**, el puente H **TB6612FNG**, el sensor **HC-SR04** y los dos motores TT directamente sobre la **protoboard de 400 puntos**:
 
-<div align="center" style="margin: 1.5rem 0;">
-  <img src="../../assets/images/Electronica_esq.PNG" alt="Robot Esquivador de Obstáculos" style="max-height: 420px; width: auto; border-radius: 12px; border: 1px solid rgba(0, 184, 212, 0.35); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); display: inline-block;">
-</div>
+<img src="../../../assets/images/Electronica_esq.PNG" alt="Esquema electrónico" style="max-height: 420px; width: auto; border-radius: 12px; border: 1px solid rgba(0, 184, 212, 0.35); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); display: inline-block;">
 
 
 !!! warning "Nota sobre la Alimentación (LiPo 2S vs. Pila de 9V)"
@@ -43,9 +41,7 @@ El circuito integra el **Arduino Nano**, el puente H **TB6612FNG**, el sensor **
   - `GND` → **GND** común.
   - `Trig` / `Echo` → Pines digitales **D10 / D11** del Arduino mediante cables jumper Hembra–Macho.
 
-<div align="center" style="margin: 1.5rem 0;">
-  <img src="../../assets/images/Conexiones.jpeg" alt="Robot Esquivador de Obstáculos" style="max-height: 420px; width: auto; border-radius: 12px; border: 1px solid rgba(0, 184, 212, 0.35); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); display: inline-block;">
-</div>
+<img src="../../../assets/images/Conexiones.jpeg" alt="Conexiones en protoboard" style="max-height: 420px; width: auto; border-radius: 12px; border: 1px solid rgba(0, 184, 212, 0.35); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); display: inline-block;">
 
 
 

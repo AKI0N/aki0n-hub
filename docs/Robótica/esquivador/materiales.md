@@ -8,12 +8,11 @@ Esta lista reúne todos los componentes electrónicos, mecánicos y de conexión
 
 | Imagen | Componente | Cantidad | Descripción / Función |
 | :---: | :--- | :---: | :--- |
-| <img src="../../assets/images/arduinonano.jpeg" width="65" style="border-radius: 6px;"> | **Arduino Nano** | 1 | Microcontrolador principal encargado de leer el sensor y controlar la lógica de evasión. |
-| <img src="../../assets/images/tb6612fng.jpeg" width="65" style="border-radius: 6px;"> | **Driver TB6612FNG** | 1 | Puente H dual de alta eficiencia para controlar el sentido de giro y velocidad (PWM) de ambos motores. |
-| <img src="../../assets/images/hcsr04.jpeg" width="65" style="border-radius: 6px;"> | **Sensor Ultrasónico HC-SR04** | 1 | Sensor frontal encargado de medir la distancia hacia los obstáculos mediante ultrasonido. |
-| <img src="../../assets/images/protobard.jpeg" width="65" style="border-radius: 6px;"> | **Protoboard de 400 puntos** | 1 | Base de prototipado donde se montan el Arduino Nano y el driver TB6612FNG sin necesidad de soldar. |
-| <img src="../../assets/images/lipo2s.jpeg" width="65" style="border-radius: 6px;"> | **Batería LiPo 2S (7.4 V)** | 1 | Fuente de alimentación principal para los motores y la lógica del sistema. |
-
+| ![Arduino Nano](../../assets/images/arduinonano.jpeg){ width="65" style="border-radius: 6px;" } | **Arduino Nano** | 1 | Microcontrolador principal encargado de leer el sensor y controlar la lógica de evasión. |
+| ![TB6612FNG](../../assets/images/tb6612fng.jpeg){ width="65" style="border-radius: 6px;" } | **Driver TB6612FNG** | 1 | Puente H dual de alta eficiencia para controlar el sentido de giro y velocidad (PWM) de ambos motores. |
+| ![HC-SR04](../../assets/images/hcsr04.jpeg){ width="65" style="border-radius: 6px;" } | **Sensor Ultrasónico HC-SR04** | 1 | Sensor frontal encargado de medir la distancia hacia los obstáculos mediante ultrasonido. |
+| ![Protoboard](../../assets/images/protobard.jpeg){ width="65" style="border-radius: 6px;" } | **Protoboard de 400 puntos** | 1 | Base de prototipado donde se montan el Arduino Nano y el driver TB6612FNG sin necesidad de soldar. |
+| ![LiPo 2S](../../assets/images/lipo2s.jpeg){ width="65" style="border-radius: 6px;" } | **Batería LiPo 2S (7.4 V)** | 1 | Fuente de alimentación principal para los motores y la lógica del sistema. |
 ---
 
 ## ⚙️ Tracción y Estructura
