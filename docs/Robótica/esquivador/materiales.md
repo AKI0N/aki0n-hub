@@ -13,6 +13,7 @@ Esta lista reúne todos los componentes electrónicos, mecánicos y de conexión
 | ![HC-SR04](../../assets/images/hcsr04.jpeg){ width="65" style="border-radius: 6px;" } | **Sensor Ultrasónico HC-SR04** | 1 | Sensor frontal encargado de medir la distancia hacia los obstáculos mediante ultrasonido. |
 | ![Protoboard](../../assets/images/protobard.jpeg){ width="65" style="border-radius: 6px;" } | **Protoboard de 400 puntos** | 1 | Base de prototipado donde se montan el Arduino Nano y el driver TB6612FNG sin necesidad de soldar. |
 | ![LiPo 2S](../../assets/images/lipo2s.jpeg){ width="65" style="border-radius: 6px;" } | **Batería LiPo 2S (7.4 V)** | 1 | Fuente de alimentación principal para los motores y la lógica del sistema. |
+
 ---
 
 ## ⚙️ Tracción y Estructura
